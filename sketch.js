@@ -8,7 +8,7 @@ function draw() {
       line(i, 0, i, height); 
       line(0, i, width, i);
     for(let j = 20; j <height; j= j+20){
-      ellipse(i, j, 10, 10);
+      ellipse(i, j, 20, 20);
     }
   }
 }
